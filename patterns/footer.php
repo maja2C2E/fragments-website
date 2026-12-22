@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:group {"className":"wrap footer-top","layout":{"type":"default"}} -->
 <div class="wp-block-group wrap footer-top">
 <!-- wp:paragraph {"className":"link-row"} -->
-<p class="link-row"><a aria-label="FragMENTS home" class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>"><img alt="FragMENTS" height="82" src="<?php echo esc_url( get_theme_file_uri( '/assets/images/project-logo.png' ) ); ?>" width="216"/></a></p>
+<p class="link-row"><a aria-label="FragMENTS home" class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>"><img alt="FragMENTS" height="130" src="<?php echo esc_url( get_theme_file_uri( '/assets/images/project-logo-christmas.png' ) ); ?>" width="260"/></a></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"footer-institution institution-identity","layout":{"type":"default"}} -->
 <div class="wp-block-group footer-institution institution-identity">

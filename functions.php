@@ -16,7 +16,7 @@ add_action( 'wp_enqueue_scripts', 'fragments_styles' );
 /** Project wall mark, unless the administrator has selected a custom Site Icon. */
 function fragments_wall_site_icon() {
     if ( ! has_site_icon() ) {
-        echo '<link rel="icon" type="image/png" href="' . esc_url( get_theme_file_uri( '/assets/images/favicon-wall.png' ) ) . '">' . "\n";
+        echo '<link rel="icon" type="image/png" href="' . esc_url( get_theme_file_uri( '/assets/images/favicon-wall-christmas.png' ) ) . '">' . "\n";
     }
 }
 add_action( 'wp_head', 'fragments_wall_site_icon' );
@@ -484,3 +484,14 @@ function fragments_lecture_remove_timing_paragraphs( $content ) {
     return $content;
 }
 add_filter( 'render_block_core/paragraph', 'fragments_lecture_remove_timing_paragraphs', 12 );
+
+/** Use the supplied Christmas wordmark in previously saved theme blocks. */
+function fragments_christmas_wordmark( $content ) {
+    return str_replace( '/assets/images/project-logo.png', '/assets/images/project-logo-christmas.png', $content );
+}
+add_filter( 'render_block', 'fragments_christmas_wordmark', 25 );
+/** Apply the matching wall icon to WordPress-generated browser icon links. */
+function fragments_christmas_site_icon( $url ) {
+    return get_theme_file_uri( '/assets/images/favicon-wall-christmas.png' );
+}
+add_filter( 'get_site_icon_url', 'fragments_christmas_site_icon' );

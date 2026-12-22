@@ -1,6 +1,6 @@
 /*
 Theme Name: FragMENTS
-Version: 3.0.48
+Version: 3.0.49
 Requires at least: 6.6
 Requires PHP: 7.4
 Description: A multipage research website with native WordPress blocks.
@@ -374,3 +374,6 @@ License: GPL-2.0-or-later
 @media(max-width:1050px){.home-news-grid{grid-template-columns:minmax(0,1fr);gap:28px}.home-news-grid .home-news-card+.home-news-card{border-top:1px solid var(--line);padding-top:28px}}
 @media(max-width:650px){.home-news-grid .home-news-card{grid-template-columns:90px minmax(0,1fr);gap:18px}.home-news-grid .home-news-card h3{font-size:22px}.home-news-grid .home-news-image img{height:120px}}
 @media(max-width:380px){.home-news-grid .home-news-card{grid-template-columns:72px minmax(0,1fr);gap:14px}.home-news-grid .home-news-image img{height:96px}}
+
+/* Christmas wordmark: preserve the entire hat and the supplied transparent canvas. */
+.site-header .brand img[src*="project-logo-christmas.png"],.site-footer .brand img[src*="project-logo-christmas.png"]{height:auto;object-fit:contain;aspect-ratio:2/1}

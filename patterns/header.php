@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:html --><!-- wp:group {"tagName":"header","className":"site-header","layout":{"type":"default"}} -->
 <header class="wp-block-group site-header"><!-- wp:group {"className":"header-inner wrap","layout":{"type":"default"}} -->
 <div class="wp-block-group header-inner wrap"><!-- wp:html -->
-<a aria-label="FragMENTS home" class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>"><img alt="FragMENTS" height="82" src="<?php echo esc_url( get_theme_file_uri( '/assets/images/project-logo.png' ) ); ?>" width="216"/></a>
+<a aria-label="FragMENTS home" class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>"><img alt="FragMENTS" height="130" src="<?php echo esc_url( get_theme_file_uri( '/assets/images/project-logo-christmas.png' ) ); ?>" width="260"/></a>
 <!-- /wp:html --><!-- wp:navigation {"overlayMenu":"mobile","className":"site-nav","layout":{"type":"flex","justifyContent":"right"}} -->
 <!-- wp:navigation-link {"label":"Project","url":"<?php echo esc_url( fragments_page_url( 'about' ) ); ?>","kind":"custom"} /-->
 <!-- wp:navigation-link {"label":"Research","url":"<?php echo esc_url( fragments_page_url( 'research' ) ); ?>","kind":"custom"} /-->
